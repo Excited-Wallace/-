@@ -1,0 +1,15 @@
+# Keil MDK 编译产物
+Objects/
+Listings/
+
+# Keil 个人用户配置（包含用户名的文件）
+*.uvguix.*
+*.ini
+
+# 调试配置
+DebugConfig/
+
+# 其他编辑器临时文件
+*.bak
+*.tmp
+*.orig
